@@ -1,0 +1,29 @@
+name: market_app
+description: >
+  تطبيق سوق خدمات مبدئي للسوق السورية والعربية باستخدام Flutter وFirebase.
+
+# الإصدار الأولي للتطبيق
+version: 1.0.0+1
+
+environment:
+  # تم رفع الحد الأدنى لإصدار Dart إلى 3.2 لأن بعض إضافات Firebase تتطلب ذلك.
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # استخدم الإصدارات الحديثة لمكتبات Firebase لتجنب تعارضات التوافق مع Dart SDK
+  firebase_core: ^4.2.0
+  firebase_auth: ^6.1.1
+  cloud_firestore: ^6.0.3
+  # يمكن إضافة firebase_storage أو firebase_messaging لاحقاً عند الحاجة
+  # إذا كنت ترغب بدعم الترجمات، يمكنك إعادة تفعيل flutter_localizations وإضافة intl
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
